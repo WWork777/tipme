@@ -1,0 +1,197 @@
+header{
+    display: none !important;
+}
+.header{
+    font-weight: 600;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    text-align: center;
+    padding: 10px 20px;
+    height: 70  px;
+    background-color: #EEEADF;
+    width: 80%;
+    margin: 20px 9% 0 9%;
+    border-radius: 15px;
+    z-index: 1000;
+    position: fixed;
+    .navbar{
+        display: flex;
+        gap: 20px;
+        margin-left: 12%;
+        :hover{
+            cursor: pointer;
+            color: #a17384;
+            text-decoration: underline;
+        }
+        a{
+            text-decoration: none;
+            color: #1E1E1E;
+            font-size: 25px;    
+           
+        }
+        .dropdown-content a:hover {
+          color: #a17384 !important;
+          text-decoration: none !important;
+        }
+    }
+    .contacts{
+        align-items: center;
+        display: flex;
+        gap: 20px;
+        a{
+            text-decoration: none;
+            color: #1E1E1E;
+            font-size: 25px;
+        }
+        .social{
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            svg{
+                padding-top: 10px;
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 1500px) {
+  a{
+    font-size: 22px !important;    
+   
+}
+
+}
+
+@media screen and (max-width: 1370px) {
+  a{
+    font-size: 18px !important;    
+   
+}
+
+}
+
+@media screen and (max-width: 1200px) {
+    .header{
+        display: none;
+       
+    }
+    .dropdown::after{
+      content: "";
+      display: inline-block;
+      vertical-align: .14em !important;
+      border-top: .4em solid !important;
+      border-right: .4em solid transparent !important;
+      border-left: .4em solid transparent !important;
+      margin-left: 2px;
+    }
+    .header-mobile{
+        position: fixed;
+        z-index: 2000;
+        width: 100%;
+        display: flex !important; 
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 30px;
+        background-color: #ffffff;
+        color: rgb(0, 0, 0);
+    }
+    .header__logo {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      h1{
+        font-size: 18px !important;
+        font-weight: 600;
+      }
+        img{
+          padding-top: 5px;
+        } 
+      }
+      
+      .header__hamburger {
+        margin-right: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 25px;
+        height: 20px;
+        cursor: pointer;
+      }
+      
+      .hamburger__line {
+        background-color: rgb(0, 0, 0);
+        height: 3px;
+        width: 100%;
+        border-radius: 3px;
+      }
+      
+      .header__menu {
+        margin-right: 60px;
+        text-align: right;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #ffffff;
+        color: rgb(0, 0, 0);
+        width: 100% !important;
+        max-width: 400px;
+        display: none;
+        flex-direction: column;
+        border-radius: 0 0 5px 5px;
+        z-index: 1000;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.3s ease-in-out;
+      }
+      
+      .header__menu.open {
+        display: flex;
+        z-index: 1000;
+        height: fit-content;
+        max-height: 100vh;
+        margin-top: 12px;
+        min-width: 100%;
+      }
+
+    
+      .header__contacts{
+        margin-top: 15px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        .header__contacts-phone{
+          margin-left: 15px
+        }
+        .header__contacts-link{
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            padding-right: 15px;
+            align-items: center;
+            margin-right: 60px;
+        }
+      }
+      .header__menu ul {
+        list-style: none;
+        padding-right: 17px;
+        margin: 0;
+        margin-right: 60px;
+      }
+      
+      .header__menu li {
+        margin: 10px 0;
+      }
+      
+      .header__menu a {
+        color: rgb(0, 0, 0);
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-family: inherit;
+        font-weight: 600;
+        
+      }
+
+}

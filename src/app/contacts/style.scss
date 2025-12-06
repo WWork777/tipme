@@ -1,0 +1,296 @@
+.contacts-page{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 96%;
+    margin-right: auto;
+    margin-left: auto;  
+    .circle-container-contacts{
+        position: absolute;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: translate(-40%, -45%);
+        .circle-large-contacts {
+          position: absolute;
+          border-radius: 1000px;
+          width: 1100px;
+          height: 1100px;
+          background-color: #142977eb;
+          z-index: 1;
+          animation: circleone 1.5s ease-in-out;
+        }
+    
+        .circle-medium-contacts {
+          position: absolute;
+          border-radius: 1000px;
+          width: 900px;
+          height: 900px;
+          background-color: #1f3da9eb;
+          z-index: 2;
+          animation: circleone 1s ease-in-out;
+        }
+    
+        .circle-small-contacts {
+          position: absolute;
+          border-radius: 1000px;
+          width: 700px;
+          height: 700px;
+          background-color: #2f4bb0eb;
+          z-index: 3;
+          animation: circleone 0.5s ease-in-out;
+        }
+      }
+      .circle-container-contacts-second{
+        position: absolute;
+        width: auto;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: -30%;
+        transform: translate(100%, -60%);
+        .circle-large-contacts-second {
+          position: absolute;
+          border-radius: 1000px;
+          width: 600px;
+          height: 600px;
+          background-color: #142977eb;
+          z-index: 1;
+          animation: circleone 1.5s ease-in-out;
+        }
+    
+        .circle-medium-contacts-second {
+          position: absolute;
+          border-radius: 1000px;
+          width: 450px;
+          height: 450px;
+          background-color: #1f3da9eb;
+          z-index: 2;
+          animation: circleone 1s ease-in-out;
+        }
+    
+        .circle-small-contacts-second {
+          position: absolute;
+          border-radius: 1000px;
+          width: 300px;
+          height: 300px;
+          background-color: #2f4bb0eb;
+          z-index: 3;
+          animation: circleone 0.5s ease-in-out;
+        }
+      }
+    .contacts-h1{
+        margin-top:250px;
+        font-size: 70px;
+        color: white;
+        z-index: 20;
+        position: relative;
+    }
+    .contacts-block{
+        margin-top: 100px;
+        margin-bottom: 250px;
+        display: flex;
+        flex-wrap: wrap;    
+        gap: 40px;
+        justify-content: center;
+        z-index: 10;
+    }
+    .contact-card{
+        border-radius: 25px;
+        height: 250px;
+        width: calc(20% - 20px);
+        min-width: 300px;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        z-index: 10;
+        svg{
+            margin-top: 20px;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        p{
+            margin-top: 10px;
+            color: #8B8B8B;
+            font-size: 20px;
+            font-weight: 600;
+        }
+    }
+    .email{
+        svg{
+                width: 150px;
+        }
+        P{
+            margin-top: -20px;
+        }
+    }
+    .telegram{
+        svg{
+            margin-top: 50px;
+        }
+        a{
+            margin-top: -5px;
+        }
+        p{
+            margin-top: 5px;
+        }
+    }
+    .whatsapp{
+        svg{
+            margin-top: 50px;
+        }
+        a{
+            margin-top: -5px;
+        }
+    }
+    .phone{
+        a{
+            margin-top: -10px;
+        }
+        p{
+            margin-top: -40px;
+        }
+    }
+
+}
+
+@media screen and (max-width: 1400px) {
+    .contacts-h1{
+        font-size: 70px !important;
+    }
+    .circle-container-contacts{
+        transform: translate(-50%, -20%);
+    
+        .circle-large-contacts {
+          width: 900px !important;
+          height: 900px !important;
+        }
+    
+        .circle-medium-contacts {
+          width: 700px !important;
+          height: 700px !important;
+        }
+    
+        .circle-small-contacts {
+          width: 500px !important;
+          height: 500px !important;
+        }
+      }
+    //   .circle-container-contacts-second{
+    //     transform: translate(90%, -90%) !important;
+    //     width: 50% !important;
+    //     .circle-large-contacts-second {
+    //         width: 700px !important;
+    //         height: 700px !important;
+    //     }
+    
+    //     .circle-medium-contacts-second {
+    //         width: 500px !important;
+    //         height: 500px !important;
+    //     }
+    
+    //     .circle-small-contacts-second {
+    //         width: 300px !important;
+    //         height: 300px !important;
+    //     }
+    //   }
+}
+
+@media screen and (max-width: 1200px) {
+    .circle-container-contacts-second{
+        transform: translate(90%, -60%) !important;
+    }
+    .contacts-h1{
+            margin-top: 150px !important;
+        }
+        .contacts-block{
+            margin-bottom: 50px !important;
+            margin-top: 20px !important;
+        }
+        .telegram{
+            p{
+                margin-top: 2px !important;
+            }
+        }
+        .whatsapp{
+            p{
+                margin-top: 4px !important;
+            }
+        }
+}
+
+@media screen and (max-width: 768px) {
+    .circle-container-contacts{
+        display: none !important;   
+    }
+    .circle-container-contacts-second{
+        display: none !important;   
+    }
+    .contacts-h1{
+        font-size: 54px !important;
+    }
+ 
+}
+
+@media screen and (max-width: 678px) {
+    .contact-card{
+        min-width: 250px !important;
+        a{
+            font-size: 18px !important;
+        }
+       
+    }
+    .contacts-block{
+        gap: 20px !important;
+    }
+    .phone{
+        p{
+            margin-top: -45px !important;
+        }
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .contacts-block{
+        flex-wrap: nowrap;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-card{
+        width:70% !important;
+        height: 200px !important;
+        a{
+            font-size: 20px !important;
+        }
+        p{
+            font-size: 20px !important;
+        }
+       
+      
+    }
+    .telegram{
+        a{
+            margin-top: -5px !important;
+        }
+    }
+    .phone{
+        a{
+            margin-top: -5px !important;
+        }
+    }
+    .whatsapp{
+        a{
+            margin-top: -5px !important;
+        }
+    }
+}
+

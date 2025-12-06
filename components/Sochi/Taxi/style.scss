@@ -1,0 +1,66 @@
+.taxi{
+    position: relative;
+    width: 78%;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 10;
+    .taxi-title{
+        color: #fff;
+        font-size: 70px;
+    }
+    .taxi-text{
+        background-color: #eeeadf2e;
+        border-radius: 25px;
+        color: #fff;
+        font-size: 26px;
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 40px;
+    }
+    .taxi-list{
+        a{
+            color: #b0c6f7;
+            text-decoration: underline;
+        }
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    .taxi{
+        p{
+            font-size: 22px !important;
+        }
+        .taxi-title{
+            font-size: 50px !important;
+        }
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .taxi{
+        p{
+            font-size: 18px !important;
+        }
+        .taxi-title{
+            font-size: 40px !important;
+        }
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .taxi{
+        width: 100% !important;
+    }
+    .taxi-text{
+        padding: 10px 20px !important;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .taxi{
+        .taxi-title{
+            font-size: 30px !important;
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,80 @@
+.sochi {
+  position: relative;
+  z-index: 10;
+  width: 80%;
+  margin-top: 200px;
+  margin-left: 10%;
+  margin-right: 10%;
+  text-align: center;
+  .sochi-title-mian {
+    text-align: center;
+    color: white;
+    font-size: 70px;
+    span {
+      background-color: #ffffff;
+      padding: 0 10px;
+      color: black;
+    }
+  }
+  .sochi-text-main {
+    text-align: center;
+    color: white;
+    font-size: 24px;
+  }
+  .sochi-button {
+    background-color: white;
+    color: black;
+    border-radius: 25px;
+    padding: 10px 30px;
+    border: none;
+    font-size: 30px;
+    margin-top: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    a {
+      text-decoration: none;
+      color: black;
+    }
+  }
+  .sochi-button:hover {
+    background-color: #e2a4bb;
+    color: #11215eeb;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .sochi-title-mian {
+    font-size: 50px !important;
+  }
+  .sochi-text-main {
+    font-size: 22px !important;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .sochi {
+    margin-top: 100px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sochi {
+    width: 94% !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .sochi-text-main {
+    font-size: 16px !important;
+  }
+  .sochi-button {
+    padding: 10px 20px !important;
+    font-size: 22px !important;
+    margin-top: 10px !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    a {
+      text-decoration: none;
+      color: black;
+    }
+  }
+}
